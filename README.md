@@ -6,8 +6,13 @@ Performed differential gene expression analysis on RNA-Seq data from Triple-Nega
 🔍 Project Highlights
 
 RNA-Seq count data preprocessing
+
 Differential expression analysis using DESeq2
+
 Normalization and statistical testing
+
 Identification of significant DEGs
+
 Volcano plot and heatmap visualization
+
 Functional interpretation of dysregulated genes
